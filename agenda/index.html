@@ -87,6 +87,20 @@
     .hero .inner { padding: 24px 22px; }
     .logo { font-size: 40px; }
   }
+
+  .ad-label { font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; opacity: .75; }
+  .ad-leaderboard { margin-top: 28px; border-radius: 16px; padding: 26px 32px; background: linear-gradient(120deg, #123d2c, #2e6b4f); color: #fdfbf6; display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .ad-leaderboard h3 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; font-weight: 800; margin-top: 6px; }
+  .ad-leaderboard p { font-size: 14.5px; color: #e8f0ea; margin-top: 6px; max-width: 560px; line-height: 1.55; }
+  .ad-leaderboard .btn { flex: 0 0 auto; }
+  .ad-card { border: 2px dashed #b8860b; border-radius: 14px; background: #fbf6e9; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 28px 22px; min-height: 320px; }
+  .ad-card .ad-label { color: #b8860b; }
+  .ad-card h3 { font-family: "Playfair Display", Georgia, serif; font-size: 23px; font-weight: 800; margin-top: 10px; line-height: 1.3; }
+  .ad-card p { font-size: 14px; color: #33443a; line-height: 1.55; margin-top: 8px; }
+  .ad-card .btn { margin-top: 16px; }
+  .ad-strip { margin-top: 34px; border: 1.5px dashed #b8860b; border-radius: 12px; background: #fbf6e9; padding: 16px 22px; display: flex; gap: 18px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .ad-strip p { font-size: 14.5px; color: #33443a; }
+  .ad-strip b { color: #123d2c; }
 </style></head><body>
 <div class="maquete">MAQUETE — proposta de home humanizada. Compare com dicasurubici.com</div>
 <div class="topbar"><div class="wrap">
@@ -102,9 +116,19 @@
 </div></nav>
 <main class="wrap">
 <section>
-  <div class="sec-h"><h2>Agenda de Urubici</h2></div>
-  <p style="color:#5a6b60;font-size:14.5px;margin-top:10px;">O que vem aí na cidade e na região, escolhido por quem mora aqui. Data e horário conferidos na fonte de cada item.</p>
+  <div class="sec-h"><h2>Agenda de Urubici e da Serra</h2></div>
+  <p style="color:#5a6b60;font-size:14.5px;margin-top:10px;">O que vem aí na cidade e na região, escolhido por quem mora aqui. Data, horário e preço conferidos na fonte de cada item, com link para a fonte na página do evento.</p>
   <div class="grid3">
+      <article class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urubici_Igreja.jpg?width=900" alt="Centro de Urubici">
+        <div class="body">
+          <span class="kick">17/12/2026 · 18h · Grátis</span>
+          <h3>Cineclube Janelas: cinema africano para a família</h3>
+          <p>Sessão gratuita de filmes africanos voltados ao público infantil no Teatro Cajuá, com oficina de teatro e exposição literária depois. Classificação livre.</p>
+          <div class="pratica"><b>Na prática:</b> a entrada é gratuita, mas garanta o ingresso antes no Sympla. O teatro está em construção: leve cadeirinha, almofada ou tapete.</div>
+          <p class="fonte">Fonte: Sympla, Cineclube Janelas (Prêmio Catarinense de Cinema) · Foto: Wikimedia Commons (ilustrativa)</p>
+        </div>
+      </article>
       <article class="card">
         <img src="https://noticias.sc.gov.br/wp-content/uploads/2026/12/DJI_0023.jpg" alt="Serra do Corvo Branco">
         <div class="body">
@@ -116,27 +140,88 @@
         </div>
       </article>
       <article class="card">
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urubici_Igreja.jpg?width=900" alt="Centro de Urubici">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Morro_do_Campestre_Urubici.jpg?width=900" alt="Morro do Campestre, em Urubici">
         <div class="body">
-          <span class="kick">20/12/2026</span>
-          <h3>Feira de Natal no centro</h3>
-          <p>A Feira da Cidade, edição de Natal, reúne produtores da região dentro da programação do Natal Iluminado.</p>
-          <div class="pratica"><b>Na prática:</b> é o programa de fim de tarde de quem estiver na cidade no fim de semana da reabertura do Corvo Branco. Chegue a pé, o centro lota.</div>
-          <p class="fonte">Fonte: Prefeitura de Urubici e calendário oficial de eventos · Foto: Wikimedia Commons</p>
+          <span class="kick">19/12/2026 · 12h · Grátis com inscrição</span>
+          <h3>UpSerra BBQ na Vinícola Serra do Sol</h3>
+          <p>Vinho, churrasco e música ao vivo na vinícola, em encontro de mototurismo aberto ao público.</p>
+          <div class="pratica"><b>Na prática:</b> entrada gratuita, mas a inscrição prévia é obrigatória pelo site do evento. É no mesmo dia da reabertura do Corvo Branco: dá para almoçar na vinícola e descer a Serra à tarde, respeitando o horário de descida.</div>
+          <p class="fonte">Fonte: @upserra_ no Instagram, 04/12/2026 · Foto: Wikimedia Commons (ilustrativa)</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urubici_Igreja.jpg?width=900" alt="Igreja Matriz de Urubici">
+        <div class="body">
+          <span class="kick">20/12/2026 · a partir das 12h</span>
+          <h3>Festa do Natal Iluminado e Feira de Natal</h3>
+          <p>O domingo junta a 10ª Feira da Cidade, passeio de bike do SESC, motociata, chegada do Papai Noel com show de Laura Key, coral, banda marcial, presépio vivo e show de encerramento com a Banda Galopaço às 21h30, na Igreja Nossa Senhora Mãe dos Homens.</p>
+          <div class="pratica"><b>Na prática:</b> chegue a pé, o centro lota. A abertura oficial é às 18h15; quem quer a feira com calma vai no começo da tarde.</div>
+          <p class="fonte">Fonte: Prefeitura de Urubici (@prefeituradeurubici), 08/12/2026 · Foto: Wikimedia Commons</p>
         </div>
       </article>
       <article class="card">
         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Morro_do_Campestre_Urubici.jpg?width=900" alt="Morro do Campestre, em Urubici">
         <div class="body">
-          <span class="kick">31/12/2026 – 01/01/2027</span>
+          <span class="kick">31/12/2026 · 20h30</span>
           <h3>Réveillon Empire Serra Royale</h3>
-          <p>A virada do ano em Urubici tem festa marcada: o Réveillon Empire Serra Royale, na noite de 31 de dezembro para 1º de janeiro.</p>
-          <div class="pratica"><b>Na prática:</b> quem vem para a virada deve reservar hospedagem com antecedência, a cidade enche nessa época. Os detalhes completos de fim de ano estão no Guia.</div>
-          <p class="fonte">Fonte: calendário de eventos da cidade · Foto: Wikimedia Commons (ilustrativa)</p>
+          <p>A virada no Hotel Empire Serra Royale, na SC-110, das 20h30 às 4h. Ingressos no Sympla a partir de R$ 385.</p>
+          <div class="pratica"><b>Na prática:</b> quem vem para a virada deve reservar hospedagem com antecedência, a cidade enche nessa época.</div>
+          <p class="fonte">Fonte: Sympla, Réveillon Empire Serra Royale · Foto: Wikimedia Commons (ilustrativa)</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://cachoeirapapua.com.br/images/og-share.jpg" alt="Eco Parque Cachoeira Papuã">
+        <div class="body">
+          <span class="kick">31/12/2026</span>
+          <h3>Réveillon Country no The Hill Farm</h3>
+          <p>Virada em clima country, com bandas ao vivo, open food, drinks e fogos à meia-noite.</p>
+          <div class="pratica"><b>Na prática:</b> é a opção rústica da virada, para quem quer festa sem hotel de luxo. Confira ingresso e condições no perfil da casa.</div>
+          <p class="fonte">Fonte: @thehill.farm no Instagram, 04/12/2026 · Foto: divulgação do Eco Parque Papuã (ilustrativa)</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pedra_Furada_Urubici.JPG?width=900" alt="Morro da Igreja e Pedra Furada">
+        <div class="body">
+          <span class="kick">07 a 10/01/2027 · São Joaquim</span>
+          <h3>Festa Tradicionalista de Santa Isabel</h3>
+          <p>A 59ª edição da festa campeira de Santa Isabel, em São Joaquim, com carreteiro na abertura, shows de Grupo Matizes e Estação Fandangueira e provas de laço.</p>
+          <div class="pratica"><b>Na prática:</b> os shows têm entrada livre. É programa de bate e volta para quem está hospedado em Urubici na primeira semana de janeiro.</div>
+          <p class="fonte">Fonte: organização da festa, via Coisas da Roça · Foto: Wikimedia Commons (ilustrativa)</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://noticias.sc.gov.br/wp-content/uploads/2026/12/DJI_0023.jpg" alt="Serra do Corvo Branco">
+        <div class="body">
+          <span class="kick">29 a 31/01/2027</span>
+          <h3>Corvo Branco Moto Festival</h3>
+          <p>Três dias de mototurismo e rock no Parque de Exposições Manoel Prá, com Velhas Virgens, Landau, Acústicos e Valvulados e Marzio Lenzi, além de festival de vinhos de altitude e de cervejas catarinenses.</p>
+          <div class="pratica"><b>Na prática:</b> ingressos no PensaNoEvento; camping gratuito para quem tem ingresso. No domingo, a entrada é solidária: 1 kg de alimento não perecível. Menores de 12 anos não pagam.</div>
+          <p class="fonte">Fonte: PensaNoEvento, Corvo Branco Moto Festival · Foto: divulgação, Governo de SC</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pedra_Furada_Urubici.JPG?width=900" alt="Pedra da Águia, em Urubici">
+        <div class="body">
+          <span class="kick">06 a 09/02/2027</span>
+          <h3>Encontro de Ladas na Pedra da Águia</h3>
+          <p>O III South Brazil Lada Meeting reúne donos e fãs do carro russo no camping Pedra da Águia, com passeios ao Cânion do Espraiado e à Serra do Corvo Branco.</p>
+          <div class="pratica"><b>Na prática:</b> é encontro de nicho, mas rende foto boa e movimento na cidade no fim de semana anterior ao Carnaval.</div>
+          <p class="fonte">Fonte: site oficial do encontro (lada.tars.art.br) · Foto: Wikimedia Commons (ilustrativa)</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urubici_Igreja.jpg?width=900" alt="Centro de Urubici">
+        <div class="body">
+          <span class="kick">11 a 23/12/2026 · Lages · Grátis</span>
+          <h3>Natal FelizCidade em Lages</h3>
+          <p>A programação natalina de Lages segue até 23 de dezembro, com Casa do Papai Noel, Túnel Encantado, Parada de Natal e shows gratuitos.</p>
+          <div class="pratica"><b>Na prática:</b> para quem passa por Lages a caminho da Serra, vale a parada no fim da tarde.</div>
+          <p class="fonte">Fonte: Prefeitura de Lages e Fundação Cultural de Lages · Foto: Wikimedia Commons (ilustrativa)</p>
         </div>
       </article>
   </div>
 </section>
+<div class="ad-strip"><p><span class="ad-label" style="color:#b8860b;">Publicidade</span><br><b>Anuncie no Dicas Urubici</b> e fale com o turista antes de ele chegar à cidade.</p><a class="btn" href="#">Quero anunciar</a></div>
 </main>
 <footer>
   <div class="wrap">
